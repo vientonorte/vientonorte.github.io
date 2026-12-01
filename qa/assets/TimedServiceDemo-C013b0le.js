@@ -1,0 +1,1 @@
+export{t as default}from"./TimedServiceDemo-B2-usLcS.js";
