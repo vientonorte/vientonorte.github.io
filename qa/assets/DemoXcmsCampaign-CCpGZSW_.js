@@ -1,0 +1,1 @@
+import{C as e}from"./i18n-en-B8EDjpot.js";import{t}from"./TimedServiceDemo-BkUrVV_8.js";var n=e();function r(){return(0,n.jsx)(t,{forcedPath:`prototype`})}export{r as default};

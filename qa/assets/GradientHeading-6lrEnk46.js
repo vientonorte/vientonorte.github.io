@@ -1,1 +1,0 @@
-import{_ as e,b as t}from"./i18n-en-BzmM8JUV.js";var n=t();function r({children:t,as:r=`span`,className:i}){return(0,n.jsx)(r,{className:e(`heading-gradient block`,i),children:t})}export{r as t};
