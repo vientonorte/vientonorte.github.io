@@ -1,0 +1,1 @@
+import{C as e,b as t}from"./i18n-en-CHka_pjf.js";var n=e();function r({children:e,as:r=`span`,className:i}){return(0,n.jsx)(r,{className:t(`heading-gradient block`,i),children:e})}export{r as t};
