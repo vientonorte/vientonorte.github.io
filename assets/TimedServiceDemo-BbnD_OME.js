@@ -1,1 +1,0 @@
-export{t as default}from"./TimedServiceDemo-BJ__w4ek.js";

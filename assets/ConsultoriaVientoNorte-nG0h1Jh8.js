@@ -1,0 +1,1 @@
+export{t as default}from"./ConsultoriaVientoNorte-Cjwcfig2.js";
