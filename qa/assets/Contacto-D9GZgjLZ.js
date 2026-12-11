@@ -1,1 +1,0 @@
-export{t as default}from"./Contacto-Bdn0Isuc.js";
