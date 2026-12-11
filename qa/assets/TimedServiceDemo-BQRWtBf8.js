@@ -1,0 +1,1 @@
+export{t as default}from"./TimedServiceDemo-nYQfm-Pg.js";
