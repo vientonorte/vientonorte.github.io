@@ -1,6 +1,27 @@
 <!DOCTYPE html>
 <html lang="es">
   <head>
+    <script data-consent-default>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent','default',{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});
+      try {
+        var c = JSON.parse(localStorage.getItem('vn-consent-v1') || 'null');
+        // #421 B · sin elección completa: el hero de la home sube el CTA sobre el mockup (solo teléfonos
+        // angostos) hasta que la persona elige. Se marca antes del primer pintado para no mover el layout.
+        if (!(c && c.version === 1 && typeof c.analytics === 'boolean' && c.analytics === c.ads)) {
+          document.documentElement.setAttribute('data-consent-pending', '');
+        }
+        if (c && c.version === 1 && c.analytics === true && c.ads === true) {
+          gtag('consent','update',{ad_storage:'granted',analytics_storage:'granted',ad_user_data:'granted',ad_personalization:'granted'});
+        }
+      } catch (e) {
+        // #421 D2 · vn-consent-v1 corrupto (o storage bloqueado): la app lo trata como «sin elección»
+        // y muestra el aviso, así que aquí también se marca pendiente (el hero sube el CTA).
+        document.documentElement.setAttribute('data-consent-pending', '');
+      }
+    </script>
+
     <script>
       // Legacy paths. Soft-404 SPA shell also hits this (Pages 404.html = index).
       (function () {
@@ -208,46 +229,48 @@
 
     <!-- CSR fallback: feedback while JS hydrates (Gemini QA + brand VN) -->
     <style>html,body{background:#050a14;min-height:100%;margin:0}#root:empty{color:#f7f2e78c;letter-spacing:.04em;background:#050a14;flex-direction:column;justify-content:center;align-items:center;gap:1rem;min-height:100dvh;font-family:system-ui,-apple-system,sans-serif;font-size:.875rem;display:flex}:root{--vn-boot-brand:#ff931e}#root:empty:before{content:"";border:3px solid #f7f2e71f;border-top-color:var(--vn-boot-brand);border-right-color:var(--vn-boot-brand);border-radius:50%;width:40px;height:40px;animation:.85s linear infinite vn-spin}#root:empty:after{content:"Viento Norte";letter-spacing:.12em;text-transform:uppercase;color:#f7f2e773;font-size:.7rem;font-weight:600}@keyframes vn-spin{to{transform:rotate(360deg)}}@media (prefers-reduced-motion:reduce){#root:empty:before{border-top-color:var(--vn-boot-brand);animation:none}}#lcp-shell{z-index:1;color:#f7f2e7;text-align:center;pointer-events:none;background:#050a14;flex-direction:column;justify-content:center;align-items:center;gap:1.25rem;padding:1.5rem;display:flex;position:fixed;inset:0}#lcp-shell[hidden],html[data-vn-route=inner] #lcp-shell{display:none!important}#lcp-shell h1{letter-spacing:-.03em;max-width:40rem;margin:0;font-family:Chillax,ui-sans-serif,system-ui,sans-serif;font-size:clamp(1.875rem,4vw,2.5rem);font-weight:700;line-height:1.12}#lcp-shell p{color:#f7f2e7b8;max-width:36rem;margin:0;font-family:Chillax,ui-sans-serif,system-ui,sans-serif;font-size:clamp(1rem,2.2vw,1.125rem);font-weight:400;line-height:1.55}</style>
-    <script type="module" crossorigin src="/assets/main-CPMzhGCz.js"></script>
+    <script type="module" crossorigin src="/assets/main-BChKvMdL.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-B0Z9INg1.js">
     <link rel="modulepreload" crossorigin href="/assets/utm-B_mEazcM.js">
-    <link rel="modulepreload" crossorigin href="/assets/track-8e2cJSDq.js">
-    <link rel="modulepreload" crossorigin href="/assets/i18n-en-CHka_pjf.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-motion-rH3kmOqQ.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-radix--YT_JrF1.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-react-Cf1CygV6.js">
-    <link rel="modulepreload" crossorigin href="/assets/index.esm-DIuhKieX.js">
-    <link rel="modulepreload" crossorigin href="/assets/dist-BJs2pqjR.js">
-    <link rel="modulepreload" crossorigin href="/assets/routes-A-KAI7_t.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-ui-Dsz7WQ72.js">
-    <link rel="modulepreload" crossorigin href="/assets/button-eJ4ihcrt.js">
-    <link rel="modulepreload" crossorigin href="/assets/fo-events-MikqBPS7.js">
-    <link rel="modulepreload" crossorigin href="/assets/AnimatePresence-DoRN02KZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/track-DXwKBrdo.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-en-Cw2S70jT.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-motion-B9y7z9Aq.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-radix-Mw1fkys3.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-DjZzjPH8.js">
+    <link rel="modulepreload" crossorigin href="/assets/index.esm-gv2vyJmV.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-B3Ahgvhx.js">
+    <link rel="modulepreload" crossorigin href="/assets/routes-sCW5Gbc8.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-ui-BrKube4M.js">
+    <link rel="modulepreload" crossorigin href="/assets/button-GSfBxVPz.js">
+    <link rel="modulepreload" crossorigin href="/assets/fo-events-B4mbgHzA.js">
+    <link rel="modulepreload" crossorigin href="/assets/AnimatePresence-i9RhMJ_x.js">
     <link rel="modulepreload" crossorigin href="/assets/scroll-to-section-CVT2hr2b.js">
-    <link rel="modulepreload" crossorigin href="/assets/mobile-header-classes-BBKjoHtm.js">
-    <link rel="modulepreload" crossorigin href="/assets/site-contact-DblwquWt.js">
-    <link rel="modulepreload" crossorigin href="/assets/page-sections-CW6UX1c9.js">
+    <link rel="modulepreload" crossorigin href="/assets/mobile-header-classes-CJ40xL-F.js">
+    <link rel="modulepreload" crossorigin href="/assets/site-contact-BabFjm87.js">
+    <link rel="modulepreload" crossorigin href="/assets/page-sections-BaNbJj6_.js">
     <link rel="modulepreload" crossorigin href="/assets/seo-BAgmwDYB.js">
-    <link rel="modulepreload" crossorigin href="/assets/Logo-zD8a7xwC.js">
-    <link rel="modulepreload" crossorigin href="/assets/i18n-es-CkeM9k24.js">
-    <link rel="modulepreload" crossorigin href="/assets/Navigation-C44EQLOd.js">
-    <link rel="modulepreload" crossorigin href="/assets/card-VU5MxF4R.js">
+    <link rel="modulepreload" crossorigin href="/assets/Logo-DXYJSkYP.js">
+    <link rel="modulepreload" crossorigin href="/assets/i18n-es-C-xQNLVR.js">
+    <link rel="modulepreload" crossorigin href="/assets/Navigation-QZqBO8jF.js">
+    <link rel="modulepreload" crossorigin href="/assets/card-BeGWccSW.js">
     <link rel="modulepreload" crossorigin href="/assets/admin-config-DkWTKoWG.js">
-    <link rel="modulepreload" crossorigin href="/assets/image-manifest-context-C2S69nmn.js">
+    <link rel="modulepreload" crossorigin href="/assets/image-manifest-context-CyYIf2PV.js">
     <link rel="modulepreload" crossorigin href="/assets/portfolio-image-urls-Bj4I3prs.js">
     <link rel="modulepreload" crossorigin href="/assets/image-overrides-B00em6m8.js">
-    <link rel="modulepreload" crossorigin href="/assets/Breadcrumbs-DUHa-Mhn.js">
-    <link rel="modulepreload" crossorigin href="/assets/SubpageToolbar-Bnw4w2o6.js">
-    <link rel="modulepreload" crossorigin href="/assets/PageShell-BndaOiTe.js">
+    <link rel="modulepreload" crossorigin href="/assets/Breadcrumbs-BK8zE-DK.js">
+    <link rel="modulepreload" crossorigin href="/assets/SubpageToolbar-CiNt7VFn.js">
+    <link rel="modulepreload" crossorigin href="/assets/PageShell-CdlixKyp.js">
     <link rel="modulepreload" crossorigin href="/assets/breadcrumb-helpers-T0dw0lWK.js">
-    <link rel="modulepreload" crossorigin href="/assets/NotFoundPage-CrlspF7o.js">
-    <link rel="modulepreload" crossorigin href="/assets/App-Bi06gzSQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/NotFoundPage-Ck1qnhJ-.js">
+    <link rel="modulepreload" crossorigin href="/assets/App-UKyc92_8.js">
     <link rel="modulepreload" crossorigin href="/assets/normalize-hash-url-CIjb3_f8.js">
-    <link rel="stylesheet" crossorigin href="/assets/track-DHTeBPn-.css">
+    <link rel="stylesheet" crossorigin href="/assets/track-rGhg7Gx8.css">
     <link rel="stylesheet" crossorigin href="/assets/main-CviNgnCK.css">
   </head>
 
   <body>
+    <div id="vn-consent-mount" data-consent-mount></div>
+
     <script>
       (function () {
         var h = (location.hash || "#/").replace(/^#/, "").split("?")[0] || "/";

@@ -1,1 +1,0 @@
-import{C as e}from"./i18n-en-CHka_pjf.js";import{t}from"./TimedServiceDemo-CgexRyU1.js";var n=e();function r(){return(0,n.jsx)(t,{forcedPath:`prototype`})}export{r as default};
