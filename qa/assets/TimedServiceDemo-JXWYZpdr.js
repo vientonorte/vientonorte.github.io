@@ -1,0 +1,1 @@
+export{t as default}from"./TimedServiceDemo-CjT_bdeR.js";

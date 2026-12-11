@@ -1,0 +1,1 @@
+import{C as e}from"./i18n-en-DRx8LXNG.js";import{t}from"./ConsultoriaVientoNorte-DOQWGcoq.js";var n=e();function r(){return(0,n.jsx)(t,{variant:`home`})}export{r as default};
