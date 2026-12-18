@@ -1,0 +1,3 @@
+sha=259e955cf851c0100d755e33d5640750c5e828ae
+ref=refs/heads/poc/ro-hero-limpio
+timestamp=2026-12-18T10:09:39Z
