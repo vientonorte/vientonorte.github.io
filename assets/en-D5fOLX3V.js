@@ -1,1 +1,0 @@
-export{t as default}from"./i18n-en-Dk8XyrNB.js";
