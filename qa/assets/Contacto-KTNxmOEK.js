@@ -1,1 +1,0 @@
-export{t as default}from"./Contacto-9gr7xiYC.js";
