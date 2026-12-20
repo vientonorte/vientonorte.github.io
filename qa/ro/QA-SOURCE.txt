@@ -1,4 +1,0 @@
-sha=5492c6abdab27d75b9361bac5e4e611c8ce1c295
-ref=refs/heads/poc/ro-hero-limpio
-timestamp=2026-12-18T18:03:36Z
-fecha_cl=2026-12-18 15:03:36 -03
