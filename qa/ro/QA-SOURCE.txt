@@ -1,5 +1,0 @@
-sha=5abb912d6bc9cf83ee07975c061a33e9d46597dc
-ref=refs/heads/cursor/ro-theme-lang-prototypes-efeb
-pr=475
-timestamp=2026-12-23T00:38:47Z
-fecha_cl=2026-12-22 21:38:47 -0300
