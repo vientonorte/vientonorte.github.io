@@ -1,1 +1,0 @@
-export{t as default}from"./Contacto-BMgs5ncr.js";
