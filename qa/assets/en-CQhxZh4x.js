@@ -1,1 +1,0 @@
-export{t as default}from"./i18n-en-B_0uwm_x.js";
