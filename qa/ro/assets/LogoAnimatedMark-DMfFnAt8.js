@@ -1,0 +1,1 @@
+import{t as e}from"./vendor-motion-D4ApWcZu.js";import{A as t}from"./i18n-en-BVAHtbvy.js";var n=t();function r({children:t}){return(0,n.jsx)(e.div,{initial:{scale:.9,opacity:0},animate:{scale:1,opacity:1},transition:{type:`spring`,stiffness:260,damping:20},children:t})}export{r as LogoAnimatedMark};
