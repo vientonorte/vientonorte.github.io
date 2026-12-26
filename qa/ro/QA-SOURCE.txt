@@ -1,3 +1,0 @@
-sha=d69402df382b828a0834f9bbc93140dc93c7dca6
-ref=refs/heads/cursor/ro-kpis-first-tabs-260b
-pr=483
