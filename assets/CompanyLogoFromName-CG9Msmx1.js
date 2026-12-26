@@ -1,0 +1,1 @@
+import{R as e}from"./i18n-en-9M1eui7x.js";import{n as t,t as n}from"./CompanyLogo-EFh4pvkD.js";var r=e();function i({company:e,size:i=`md`,className:a,flat:o=!1}){let s=t(e);return(0,r.jsx)(n,{src:s?.src,alt:`${e} logo`,size:i,className:a,wordmark:s?.wordmark,flat:o})}export{i as t};
