@@ -1,0 +1,1 @@
+import{_ as e,p as t}from"./i18n-en-BPArI7RG.js";function n(){return t({contactHref:e(`contacto`)})}export{n as t};

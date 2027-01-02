@@ -1,1 +1,0 @@
-import{_ as e,p as t}from"./i18n-en-9M1eui7x.js";function n(){return t({contactHref:e(`contacto`)})}export{n as t};

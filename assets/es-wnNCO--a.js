@@ -1,0 +1,1 @@
+export{t as default}from"./i18n-es-B71Z__ul.js";
