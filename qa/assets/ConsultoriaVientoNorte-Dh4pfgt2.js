@@ -1,0 +1,1 @@
+export{t as default}from"./ConsultoriaVientoNorte-DdYv9n_3.js";

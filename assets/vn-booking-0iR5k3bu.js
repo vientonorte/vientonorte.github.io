@@ -1,0 +1,1 @@
+export{t as recordBookingIntent}from"./vn-booking-DbVtzNq4.js";

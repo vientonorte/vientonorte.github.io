@@ -1,0 +1,1 @@
+export{t as default}from"./i18n-en-DLNB3M0l.js";

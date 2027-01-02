@@ -1,0 +1,1 @@
+import{L as e}from"./i18n-en-DLNB3M0l.js";import{t}from"./TimedServiceDemo-YSsOctRa.js";var n=e();function r(){return(0,n.jsx)(t,{forcedPath:`prototype`})}export{r as default};
